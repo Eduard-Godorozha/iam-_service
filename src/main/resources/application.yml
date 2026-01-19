@@ -1,0 +1,10 @@
+spring:
+  mvc:
+    servlet:
+      path: /
+server:
+  port: 8080
+logging:
+  level:
+    web: debug
+    root: info
