@@ -1,6 +1,6 @@
 package org.eduard.iam_service.controller;
 
-import org.eduard.iam_service.service.PostServiceImpl;
+import org.eduard.iam_service.service.impl.PostServiceImpl;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;

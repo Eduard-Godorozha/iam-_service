@@ -1,5 +1,6 @@
-package org.eduard.iam_service.service;
+package org.eduard.iam_service.service.impl;
 
+import org.eduard.iam_service.service.PostService;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
