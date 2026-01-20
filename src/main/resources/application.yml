@@ -1,10 +1,29 @@
 spring:
-  mvc:
-    servlet:
-      path: /
+  datasource:
+    url: jdbc:postgresql://localhost:5432/post_hub_local
+    username: postgres
+    password: 1710
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        default_schema: v1_iam_service
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    schemas: v1_iam_service
+    baseline-on-migrate: true
+    clean-disabled: true
+
 server:
   port: 8080
+
 logging:
   level:
-    web: debug
     root: info
+    org.springframework.web: debug
+    org.flywaydb: debug
